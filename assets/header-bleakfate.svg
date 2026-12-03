@@ -22,32 +22,13 @@
     .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
     .glow { animation: drift 12s ease-in-out infinite alternate; }
     @keyframes drift { from { transform: translate(-120px, 0); } to { transform: translate(120px, 20px); } }
-    .line { opacity: 0; animation: type 16s linear infinite both; }
-    .l1 { opacity: 1; }
-    .l2 { animation-delay: 4s; }
-    .l3 { animation-delay: 8s; }
-    .l4 { animation-delay: 12s; }
-    @keyframes type {
-      0%   { opacity: 1; clip-path: inset(0 100% 0 0); }
-      9%   { opacity: 1; clip-path: inset(0 0 0 0); }
-      19%  { opacity: 1; clip-path: inset(0 0 0 0); }
-      24%  { opacity: 1; clip-path: inset(0 100% 0 0); }
-      100% { opacity: 1; clip-path: inset(0 100% 0 0); }
-    }
-    .caret { animation: blink 1s steps(1) infinite; }
-    @keyframes blink { 50% { opacity: 0; } }
   </style>
   <g clip-path="url(#frame)">
     <rect width="1200" height="320" fill="url(#bg)"/>
     <rect width="1200" height="320" fill="url(#grid)"/>
     <ellipse class="glow" cx="600" cy="150" rx="420" ry="170" fill="url(#glow)"/>
     <text class="mono" x="600" y="160" text-anchor="middle" font-size="92" font-weight="700" fill="url(#title)" letter-spacing="4">MostViable</text>
-    <g class="mono" font-size="28" fill="#d4e5eb" text-anchor="middle">
-      <text class="line l1" x="600" y="222">Python · JavaScript · Go<tspan class="caret" fill="#83c5d4">_</tspan></text>
-      <text class="line l2" x="600" y="222">VPN infrastructure &amp; network transports<tspan class="caret" fill="#83c5d4">_</tspan></text>
-      <text class="line l3" x="600" y="222">Xray · Remnawave · Hysteria 2<tspan class="caret" fill="#83c5d4">_</tspan></text>
-      <text class="line l4" x="600" y="222">now: building BLEAKFATE<tspan class="caret" fill="#83c5d4">_</tspan></text>
-    </g>
+    <text class="mono" x="600" y="222" text-anchor="middle" font-size="28" fill="#d4e5eb">Building BLEAKFATE</text>
     <rect x="0" y="316" width="1200" height="4" fill="#6d9eb4" opacity=".6"/>
   </g>
 </svg>
